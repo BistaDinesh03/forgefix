@@ -213,7 +213,7 @@ def report(
         ),
     ] = None,
 ) -> None:
-    """Write the markdown health report (score, breakdown, top fixes)."""
+    """Write the Markdown health report (score, breakdown, top fixes)."""
     root = _resolve_root(path)
     config = load_config(root)
     result = scan(root, disabled=config.disabled_rules)
